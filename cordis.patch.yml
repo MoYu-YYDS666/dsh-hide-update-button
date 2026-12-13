@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-hide-update-button
+      name: '@local/dsh-hide-update-button'

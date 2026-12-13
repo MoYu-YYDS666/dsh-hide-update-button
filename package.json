@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-hide-update-button",
+  "version": "1.0.0",
+  "description": "Hide the desktop update download button beside the sidebar account row in DeepSeek Harness, so it cannot be clicked by accident. Updates stay available from Settings.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "ui",
+    "update",
+    "sidebar",
+    "css"
+  ],
+  "homepage": "https://github.com/MoYu-YYDS666/dsh-hide-update-button#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MoYu-YYDS666/dsh-hide-update-button.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MoYu-YYDS666/dsh-hide-update-button/issues"
+  },
+  "author": "MoYu-YYDS666",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets/icon-180.png",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hide the desktop update button",
+    "description": "Hides the update download control beside the sidebar account row so it cannot be clicked by accident. Updates stay available from Settings."
+  }
+}
